@@ -1,0 +1,7 @@
+{
+  "name": "VitalWatch AI",
+  "description": "An AI-powered continuous health monitoring platform focused on early disease detection and preventive healthcare through real-time vital tracking and pattern analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
